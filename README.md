@@ -222,7 +222,7 @@ KioskBoard.run('.js-virtual-keyboard');
 ## Language (JSON)
 The `keysJsonUrl` option has to be set if custom keys are not defined with the `keysArrayOfObjects` option. JSON format has to be: `[{"key":"value", "key":"value"}, ...]`. Each object in that array creates a row element (HTML) on the keyboard. The "key" in the objects is used as an "index" for each Keyboard Keys. The "value" is each key's value and inner text.
 
-Additionally, KioskBoard includes 9 different language packages: `Arabic`, `English`, `French`, `German`, `Hungarian`, `Persian`, `Russian`, `Spanish`, and `Turkish`.
+Additionally, KioskBoard includes 10 different language packages: `Arabic`, `English`, `French`, `German`, `Hungarian`, `Persian`, `Portuguese`, `Russian`, `Spanish`, and `Turkish`.
 
 An example of a JSON file (for custom keys) in English.
 ```json
